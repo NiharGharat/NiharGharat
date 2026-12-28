@@ -17,17 +17,17 @@ Here are some ideas to get you started:
 
 ![](https://komarev.com/ghpvc/?username=NiharGharat)
 
-- Pursuing Masters CS student at UT Arlington(enrolled in Spring 2022, expected graduation in Dec 2023).
+- Currently working at FedEx Office as a Fullstack developer(~3 years)
+- Masters in CS from UT Arlington(2023 Dec grad)
 - Ex-LTI Senior Product Engineer(3.5 years work experience)
 - LTI experience tech stack experience - Java, Spark, Ubuntu as OS of choice.
 - Passionate about product development, and building stuff from scratch.
 
-- 🔭 I’m currently working on - Youtube Playlist Puller - A Java project for pulling playlist data from youtube.
+- 🔭 I’m currently working on - Workout Recommendation App
 - Also, currently building my github profile
-- 🌱 I’m currently learning Javascript
 - 📫 How to reach me: nihar.gharat@gmail.com
 - 😄 Pronouns: He/Him
-- Languages experience - Java, Python, C
+- Languages experience - Java, Python, C, TypeScriptJS
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=NiharGharat&show_icons=true&locale=en" alt="jxck-s" /></p>
 
